@@ -7,7 +7,7 @@
   "stage": "10",
   "kind": "visualizer",
   "class": "execution",
-  "app": "APK:Softapps/Scanalyzer.Like.audio/Web_Front/dist/index.html?solo=1#/cloud",
+  "app": "APK:Softapps/SCANALYZER_SUITE/Scanalyzer.Like.audio/Web_Front/dist/index.html?solo=1#/cloud",
   "arraysIn": [
     "multi_dimensional_vectors",
     "spectral_flux_arrays",
