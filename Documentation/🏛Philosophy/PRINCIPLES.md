@@ -1,7 +1,7 @@
 # VISUALIZER.5D-MultiVector principles
 
 VISUALIZER.5D-MultiVector holds no code. It is a manifest (`display.json`) naming one screen of the Scanalyzer web app
-— nothing of its own: there is no 5D screen, and `app` opens `#/cloud`, the same 3D point cloud `VISUALIZER.3D-PointCloud` names — and filing it under `Softapps/VISUALIZER/`. Ecosystem rules are in the monorepo's
+— nothing of its own: there is no 5D screen, and the `route` `#/scanalyzer-3d` opens the Scanalyzer 3D window (`#/cloud`), the same 3D point cloud `VISUALIZER.3D-PointCloud` names — and filing it under `Softapps/VISUALIZER/`. Ecosystem rules are in the monorepo's
 `Documentation/🏛Philosophy/` (*Soft Apps*); this page names what this folder keeps.
 
 ## The rules it keeps
@@ -21,11 +21,9 @@ VISUALIZER.5D-MultiVector holds no code. It is a manifest (`display.json`) namin
 
 ## Where it breaks them
 
-- **The launcher opens a folder, not the screen.** Under `Softapps/` the catalogue reads `entry`
-  and `tech`, not `app` (`APP_MANIFEST` note, `PODS/POD.THIN/WEB.OsApi/SRC/server.py:2765`); this
-  manifest has no `entry`, so `walk_project()` (`:3842`) lists it as a `folder` app that opens the
-  directory. No display under `PODS/POD.THIN/OS/` frames it, so the desktop has no window for it.
+- **A pointer, not a window.** The manifest carries `route` `#/scanalyzer-3d` (PLAN-3415.01) and no page, so the Launch Pad lists the folder and `OS.launchApp`
+  (`PODS/POD.THIN/OS/Window Manager/launch-app/launch-app.js`) opens `PODS/POD.THIN/OS/Scanalyzer 3D/display.json`, the window that frames
+  `?solo=1#/cloud`. The folder only keeps the entry where people look for it.
 - **`arraysIn`, `dataOut`, `dataChannels` are read by nothing.** They are descriptive;
   `apkos/scanalyzer/handoff` is a `postMessage`, not an MQTT topic.
-- **It names a visualization that does not exist.** `TAB_IDS` (`Web_Front/src/App.tsx:38`) has no 5D tab and nothing computes a 5D manifold; `description`, `arraysIn` and `dataOut` describe one anyway.
-- **No OS window frames it.** There is no `PODS/POD.THIN/OS/Scanalyzer 5D/`, so `list_displays()` never shows it on the desktop.
+- **The repository is named for a visualization that does not exist.** `TAB_IDS` (`Web_Front/src/App.tsx:38`) has no 5D tab and nothing computes a 5D manifold. The manifest says so — `name` "MultiVector (opens the 3D Point Cloud)", and the `description` ends "There is no separate five-dimensional view" — and its `route` opens the 3D window; only the folder and repository names still say 5D.

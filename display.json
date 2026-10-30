@@ -1,14 +1,14 @@
 {
   "id": "Scanalyzer_5D",
-  "name": "5D MultiVector Visualizer",
+  "name": "MultiVector (opens the 3D Point Cloud)",
   "icon": "\ud83c\udf0c",
   "group": "Scanalyzer",
   "subGroup": "2 \u00b7 Views",
   "stage": "10",
   "kind": "visualizer",
   "class": "execution",
-  "app": "APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud",
-  "description": "EXECUTION: DEVICE UNDER TEST \u2014 Opens the Scanalyzer's point cloud (#/cloud), the same view as 3D-PointCloud: three acoustic features on three axes, colour by category. There is no separate five-dimensional view.",
+  "route": "#/scanalyzer-3d",
+  "description": "EXECUTION: DEVICE UNDER TEST \u2014 Opens the OS Scanalyzer 3D window (the point cloud, #/cloud), the same window as 3D-PointCloud: three acoustic features on three axes, colour by category. There is no separate five-dimensional view.",
   "topic": "APK.audio/Gui/Display/Scanalyzer_5D",
   "autostart": false
 }
