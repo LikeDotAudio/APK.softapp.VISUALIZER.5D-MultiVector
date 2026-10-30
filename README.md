@@ -72,6 +72,9 @@ instead of switching tabs.
 
 ---
 
+## 📚 Wiki
+The depth lives in the wiki: [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
+
 ## 🛣 Plans
 
 None in this repository. Plans live in
