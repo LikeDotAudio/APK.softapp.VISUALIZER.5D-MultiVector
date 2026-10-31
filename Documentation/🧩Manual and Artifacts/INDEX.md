@@ -7,6 +7,6 @@ How to use it and how it is built.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [ARCHITECTURE.md](ARCHITECTURE.md) | VISUALIZER.5D-MultiVector architecture |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — VISUALIZER.5D-MultiVector |
 | [SMOKE.md](SMOKE.md) | Smoke test — VISUALIZER.5D-MultiVector |
 <!-- /wiki:index -->
