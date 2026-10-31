@@ -1,34 +1,26 @@
-# VISUALIZER.5D-MultiVector architecture
+# Architecture — VISUALIZER.5D-MultiVector
 
-## Using it
+← [Wiki home](../README.md)
 
-Open the Scanalyzer "5D MultiVector Visualizer" screen, or browse to
+## What it is
 
-```
-APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/cloud
-```
+A launcher place with **no tile**: `README.md` and this wiki. No `display.json`, no code.
 
-on a host serving the built Scanalyzer. Without `?solo=1` the full app opens on the same tab, with
-its own header and tab strip.
+## How the walker treats it
 
-## Files
-
-| File | Role |
-|---|---|
-| `display.json` | The manifest: `id` `Scanalyzer_5D`, `group` Scanalyzer, `subGroup` 2 · Views, `stage` 10, `kind` `visualizer`, `route` `#/scanalyzer-3d` (the OS window it points at), `topic` `APK.audio/Gui/Display/Scanalyzer_5D` |
-| `README.md` | Front door |
-
-The Scanalyzer's hub folder `SCANALYZER.Like.audio/08_VISUALIZERS/` links back to this folder with a
-symlink.
-
-## How the screen is reached
+`walk_project()` (`PODS/POD.THIN/WEB.OsApi/SRC/osapi/apps.py`) lists a folder when it holds an
+entry marker (`index.html`, `Cargo.toml`, …), its own `display.json`, a placement in
+`OS/system/pipeline.json`, or when an OS display names it as `launcher`
+(`launcher_mirrors()`). None of those holds here, so it returns nothing and the Launch Pad shows no
+tile. The screen it used to open is reached through the **3D Point Cloud** tile
+(`VISUALIZER.3D-PointCloud`), whose manifest is generated from `PODS/POD.THIN/OS/Scanalyzer 3D/display.json`.
 
 ```
-OS desktop window (none)
-  └─ iframe APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html
-        ?solo=1        → soloWindow.ts: hide header/tabs, hand-offs go to the shell
-        #/cloud         → App.tsx tabFromHash() → CloudTab/CloudTab.tsx
-Launcher (project-apps.json) → this folder, a pointer (`route` `#/scanalyzer-3d`) → OS.launchApp opens the window above
+OS/Scanalyzer 3D/display.json  "launcher": "APK:Softapps/VISUALIZER/VISUALIZER.3D-PointCloud"
+   └─ launcher_mirrors() ─▶ tile in VISUALIZER.3D-PointCloud ─ route #/scanalyzer-3d ─▶ OS window ─▶ Scanalyzer #/cloud
+VISUALIZER.5D-MultiVector  (nothing names it) ─▶ no tile
 ```
 
-The screen's code, data and tests live in `PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front`; see that repository's own wiki.
+## Inbound reference
+
+`SCANALYZER.Like.audio/08_VISUALIZERS/VISUALIZER.5D-MultiVector` symlinks here (the Scanalyzer's hub).
