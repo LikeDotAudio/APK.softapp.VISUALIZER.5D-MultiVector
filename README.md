@@ -9,7 +9,7 @@ The removed manifest also declared the topic `APK.audio/Gui/Display/Scanalyzer_5
 
 ## Bring it back
 
-If a real 5D view is built, give it its own OS display (`PODS/POD.THIN/OS/Scanalyzer 5D/display.json`) with `"launcher": "APK:Softapps/VISUALIZER/VISUALIZER.5D-MultiVector"` — the 3D-PointCloud / 4D-FaceBall pattern — and the tile comes back here, generated, with no manifest in this folder. Then regenerate the Launch Pad snapshot (`python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`).
+If a real 5D view is built, give it its own OS display (`PODS/POD.THIN/OS/Scanalyzer 5D/display.json`) with `"launcher": "APK:Softapps/VISUALIZER/VISUALIZER.5D-MultiVector"` — the 3D-PointCloud / 4D-FaceBall pattern — and the tile comes back here, generated, with no manifest in this folder. Then regenerate the Launch Pad snapshot (`python3 PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py`).
 
 The Scanalyzer's `08_VISUALIZERS/` hub used to symlink here; since SCANALYZER.Like.audio `1dc4f43` it lists this folder by portal path in its `SUITE/suite.json` (stage `08_VISUALIZERS`) and its `08_VISUALIZERS/README.md` — data, not a file link.
 
