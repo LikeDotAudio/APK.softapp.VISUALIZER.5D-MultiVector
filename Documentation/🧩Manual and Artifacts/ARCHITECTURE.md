@@ -23,4 +23,4 @@ VISUALIZER.5D-MultiVector  (nothing names it) ─▶ no tile
 
 ## Inbound reference
 
-`SCANALYZER.Like.audio/08_VISUALIZERS/VISUALIZER.5D-MultiVector` symlinks here (the Scanalyzer's hub).
+No file reference: the Scanalyzer's `08_VISUALIZERS/` symlink was removed (`1dc4f43`); it lists this folder by portal path in its `SUITE/suite.json` (stage `08_VISUALIZERS`) and its `08_VISUALIZERS/README.md`.
