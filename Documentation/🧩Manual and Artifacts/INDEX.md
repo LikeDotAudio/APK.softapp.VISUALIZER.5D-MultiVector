@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — VISUALIZER.5D-MultiVector |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.VISUALIZER.5D-MultiVector — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — VISUALIZER.5D-MultiVector |
 <!-- /wiki:index -->
