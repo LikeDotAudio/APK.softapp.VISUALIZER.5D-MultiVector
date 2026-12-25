@@ -16,3 +16,11 @@ This repository holds no code and keeps no live contract.
 ## To restore
 
 A display under `PODS/POD.THIN/OS/` with `"launcher": "APK:Softapps/VISUALIZER/VISUALIZER.5D-MultiVector"`.
+
+## Listing by path
+
+SCANALYZER.Like.audio names this folder by portal path in `SUITE/suite.json` (stage `08_VISUALIZERS`), as this repository's README records.
+
+## Audit coverage
+
+Read: `README.md` and this page (the repository has no source, config or script file); `walk_project()` and `launcher_mirrors()` cited parts of `apps.py`. Not read: the other `Documentation/` pages, the screenshots and SCANALYZER's `suite.json`.
